@@ -35,7 +35,7 @@ In ESPHome Builder:
 
 ## Pin Layout
 
-![CB3S Board](image.png)
+![cb3s board](image.png)
 
 ## How to flash the board
 
